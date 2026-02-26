@@ -1,0 +1,194 @@
+{
+  "window_title": "Grape juice production process",
+  "serial": {
+    "port": "COM6",
+    "baudrate": 19200,
+    "parity": "N",
+    "stopbits": 1,
+    "bytesize": 8,
+    "timeout": 1
+  },
+  "poll_rate": 1.05,
+  "plcs": [
+    {
+      "name": "CAPS PLACE",
+      "slave_id": 1,
+      "di_start": 256,
+      "do_start": 512,
+      "digital_inputs": [
+        "RESET CNT",
+        "COUNT 4",
+        "COUNT OK",
+        "VERT DWN",
+        "VERT UP",
+        "HORIZ CLSD",
+        "HORIZ OUT",
+        "DIG 1 8",
+        "LASER 1",
+        "LASER 2",
+        "LASER 3",
+        "LASER 4"
+      ],
+      "digital_outputs": [
+        "4 COUNT",
+        "DOWN VLV",
+        "VIBE MTR",
+        "HORIZ VLV",
+        "CONV START",
+        "CONV RESET",
+        "VAC MTR",
+        "VAC VALVE"
+      ]
+    },
+    {
+      "name": "FILL TANK PLC",
+      "slave_id": 2,
+      "di_start": 256,
+      "do_start": 512,
+      "digital_inputs": [
+        "COUNT 4",
+        "COUNT OK",
+        "LOW LIMIT",
+        "HIGH LIMIT",
+        "TANK FULL",
+        "DIG I 7",
+        "DIG I 8",
+        "DIG I 9",
+        "DIG I 10",
+        "DIG I 11",
+        "DIG I 12",
+        "SPARE"
+      ],
+      "digital_outputs": [
+        "4 COUNT",
+        "TANK DWN",
+        "TANK UP",
+        "GAS VALVE",
+        "PUMP ON",
+        "CONV RESET",
+        "VAC VALVE",
+        "DIG O 8"
+      ]
+    },
+    {
+      "name": "GAS BOTTLE PLC",
+      "slave_id": 3,
+      "di_start": 256,
+      "do_start": 512,
+      "digital_inputs": [
+        "COUNT RESET",
+        "COUNT 4",
+        "COUNT OK",
+        "LOW LIMIT",
+        "TOP LIMIT",
+        "DIG I 6",
+        "DIG I 7",
+        "DIG I 8",
+        "DIG I 9",
+        "DIG I 10",
+        "DIG I 11",
+        "DIG I 12"
+      ],
+      "digital_outputs": [
+        "4 COUNT",
+        "DWN VLV",
+        "GAS ON",
+        "CONV START",
+        "CONV RESET",
+        "DIG O 6",
+        "DIG O 7",
+        "DIG O 8"
+      ]
+    },
+    {
+      "name": "CONVEYOR PLC",
+      "slave_id": 4,
+      "di_start": 256,
+      "do_start": 512,
+      "digital_inputs": [
+        "GAS OK",
+        "FILL OK",
+        "CAPS OK",
+        "STOPS OK",
+        "RESET GAS",
+        "RESET FILL",
+        "RESET CAPS",
+        "DIG I 8",
+        "DIG I 9",
+        "DIG I 10",
+        "DIG I 11",
+        "DIG I 12"
+      ],
+      "digital_outputs": [
+        "CONV RUN",
+        "STOPS VLV",
+        "RESET ALL",
+        "RESET COUNTS",
+        "DIG O 5",
+        "DIG O 6",
+        "DIG O 7",
+        "DIG O 8"
+      ]
+    },
+    {
+      "name": "CAPPING PLC",
+      "slave_id": 5,
+      "di_start": 256,
+      "do_start": 512,
+      "digital_inputs": [
+        "MACH START",
+        "STOP SENS",
+        "LOCK OUT",
+        "LOCK IN",
+        "TOP SENS",
+        "PROX SENS",
+        "DIG I 7",
+        "CAPP RETURN",
+        "DIG I 9",
+        "DIG I 10",
+        "DIG I 11",
+        "DIG I 12"
+      ],
+      "digital_outputs": [
+        "CONV RUN",
+        "CAPPER RUN",
+        "STAR WHL RUN",
+        "LOCK VLV",
+        "SPARE O/P",
+        "DIG O 6",
+        "DIG O 7",
+        "DIG O 8"
+      ]
+    },
+    {
+      "name": "EXPANSION PLC",
+      "slave_id": 6,
+      "di_start": 256,
+      "do_start": 512,
+      "digital_inputs": [
+        "DIG I 1",
+        "DIG I 2",
+        "DIG I 3",
+        "DIG I 4",
+        "DIG I 5",
+        "DIG I 6",
+        "DIG I 7",
+        "DIG I 8",
+        "DIG I 9",
+        "DIG I 10",
+        "DIG I 11",
+        "DIG I 12"
+      ],
+      "digital_outputs": [
+        "DIG O 1",
+        "DIG O 2",
+        "DIG O 3",
+        "DIG O 4",
+        "DIG O 5",
+        "DIG O 6",
+        "DIG O 7",
+        "DIG O 8"
+      ]
+    }
+  ]
+}
